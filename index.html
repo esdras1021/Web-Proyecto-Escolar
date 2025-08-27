@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Calentamiento Global</title>
+    <div style="text-align:center; color:green; font-family:Broadway; font-size:16pt; text-transform:uppercase;">
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body style="background-color: yellow; width: 900px; height: auto; border: 2px dotted black; margin-right: 100px; padding: 20px;"> 
+
+    <!-- Publicidad izquierda -->
+    <aside class="publicidad">
+        <img src="img/giphy.gif" width="180"
+       > <img src="img/giphy (1).gif" width="180"
+        ><img src="img/giphy (2).gif" width="180"
+   ></aside>
+
+    <!-- Contenedor principal -->
+    <div class="contenedor">
+
+        <!-- Título -->
+        <h1 class="titulo">CALENTAMIENTO GLOBAL</h1>
+
+        <!-- Menú desplegable -->
+         <!-- MENÚ DESPLEGABLE -->
+<nav class="menu">
+  <ul style="list-style:none; margin:0; padding:0; background-color:#eee; width:250px;">
+    <li style="position:relative;">
+      <a href="#" style="display:block; padding:8px; background-color:green; color:white; text-decoration:none;">CAUSAS</a>
+      <ul style="display:none; position:absolute; left:250px; top:0; list-style:none; margin:0; padding:0; background-color:#ddd; width:200px;">
+        <li style="position:relative;">
+          <a href="#" style="display:block; padding:8px; text-decoration:none; color:black;">Medio Ambiente</a>
+          <ul style="display:none; position:absolute; left:200px; top:0; list-style:none; margin:0; padding:0; background-color:#ccc; width:200px;">
+            <li><a href="#" style="display:block; padding:8px; text-decoration:none; color:black;">Deforestación</a></li>
+            <li><a href="#" style="display:block; padding:8px; text-decoration:none; color:black;">Contaminación</a></li>
+            <li><a href="#" style="display:block; padding:8px; text-decoration:none; color:black;">Extinción</a></li>
+          </ul>
+        </li>
+        <li><a href="#" style="display:block; padding:8px; text-decoration:none; color:black;">Quema de combustibles</a></li>
+        <li><a href="#" style="display:block; padding:8px; text-decoration:none; color:black;">Industrias</a></li>
+      </ul>
+    </li>
+
+    <li style="position:relative;">
+      <a href="#" style="display:block; padding:8px; background-color:green; color:white; text-decoration:none;">EFECTOS</a>
+      <ul style="display:none; position:absolute; left:250px; top:0; list-style:none; margin:0; padding:0; background-color:#ddd; width:200px;">
+        <li><a href="#" style="display:block; padding:8px; text-decoration:none; color:black;">Cambio climático</a></li>
+        <li><a href="#" style="display:block; padding:8px; text-decoration:none; color:black;">Derretimiento de glaciares</a></li>
+        <li><a href="#" style="display:block; padding:8px; text-decoration:none; color:black;">Fenómenos extremos</a></li>
+      </ul>
+    </li>
+
+    <li style="position:relative;">
+      <a href="#" style="display:block; padding:8px; background-color:green; color:white; text-decoration:none;">SOLUCIONES</a>
+      <ul style="display:none; position:absolute; left:250px; top:0; list-style:none; margin:0; padding:0; background-color:#ddd; width:200px;">
+        <li><a href="#" style="display:block; padding:8px; text-decoration:none; color:black;">Energías renovables</a></li>
+        <li><a href="#" style="display:block; padding:8px; text-decoration:none; color:black;">Reforestación</a></li>
+        <li><a href="#" style="display:block; padding:8px; text-decoration:none; color:black;">Reciclaje</a></li>
+      </ul>
+    </li>
+
+    <!-- ORGANIZACIONES: agregado con tercer nivel dentro de cada organización -->
+    <li style="position:relative;">
+      <a href="#" style="display:block; padding:8px; background-color:green; color:white; text-decoration:none;">ORGANIZACIONES</a>
+      <ul style="display:none; position:absolute; left:250px; top:0; list-style:none; margin:0; padding:0; background-color:#ddd; width:220px;">
+        <li style="position:relative;">
+          <a href="#" style="display:block; padding:8px; text-decoration:none; color:black;">ONU</a>
+          <ul style="display:none; position:absolute; left:200px; top:0; list-style:none; margin:0; padding:0; background-color:#ccc; width:200px;">
+            <li><a href="#" style="display:block; padding:8px; text-decoration:none; color:black;">Acuerdos</a></li>
+            <li><a href="#" style="display:block; padding:8px; text-decoration:none; color:black;">Programas</a></li>
+          </ul>
+        </li>
+        <li style="position:relative;">
+          <a href="#" style="display:block; padding:8px; text-decoration:none; color:black;">IPCC</a>
+          <ul style="display:none; position:absolute; left:200px; top:0; list-style:none; margin:0; padding:0; background-color:#ccc; width:200px;">
+            <li><a href="#" style="display:block; padding:8px; text-decoration:none; color:black;">Informes</a></li>
+            <li><a href="#" style="display:block; padding:8px; text-decoration:none; color:black;">Evaluaciones</a></li>
+          </ul>
+        </li>
+        <li style="position:relative;">
+          <a href="#" style="display:block; padding:8px; text-decoration:none; color:black;">ONG's</a>
+          <ul style="display:none; position:absolute; left:200px; top:0; list-style:none; margin:0; padding:0; background-color:#ccc; width:200px;">
+            <li><a href="#" style="display:block; padding:8px; text-decoration:none; color:black;">Locales</a></li>
+            <li><a href="#" style="display:block; padding:8px; text-decoration:none; color:black;">Internacionales</a></li>
+          </ul>
+        </li>
+      </ul>
+    </li>
+
+  </ul>
+</nav>
+
+<!-- Script para que funcione el menú (solo dentro de .menu) -->
+<script>
+  // usamos :scope > ul para mostrar/ocultar solamente el submenú directo
+  document.querySelectorAll(".menu li").forEach(function(li) {
+    li.addEventListener("mouseover", function() {
+      const submenu = li.querySelector(":scope > ul");
+      if (submenu) submenu.style.display = "block";
+    });
+    li.addEventListener("mouseout", function() {
+      const submenu = li.querySelector(":scope > ul");
+      if (submenu) submenu.style.display = "none";
+    });
+  });
+</script>
+<!-- Slider -->
+        <div class="slider">
+            <img src="https://img.freepik.com/vector-premium/tierra-expresion-facial-llamas-calentamiento-global_1639-46558.jpg" width="200"> 
+            <img src="https://www.shutterstock.com/image-vector/colored-vector-hand-drawn-illustration-260nw-2375584833.jpg" width="200">
+            <img src="https://www.shutterstock.com/image-vector/global-warming-vector-illustration-concept-260nw-2413306909.jpg" width="200">
+            <img src="https://i.pinimg.com/736x/e8/99/07/e89907ae8083a9e6637af2d7212e6dc6.jpg" width="200">
+            <img src="https://previews.123rf.com/images/brgfx/brgfx2302/brgfx230200976/199276591-greenhouse-effect-and-global-warming-from-pollution-illustration.jpg" width="200">
+        </div>
+
+        <!-- Primer párrafo -->
+        <p>
+            El <u>calentamiento</u> global es uno de los problemas <u>ambientales</u> más graves que enfrenta la humanidad.  
+            Su origen está relacionado con el aumento de gases de efecto invernadero que alteran el <u>clima</u> del planeta.  
+            Esto provoca <b>cambios</b> en los patrones de lluvias, <u>tormentas</u> más intensas y una <i>alteración</i> en los ecosistemas.  
+            Si no se actúa pronto, las futuras generaciones podrían enfrentar <u>desafíos</u> sin precedentes.  
+        </p>
+
+        
+                     <img class="imagen-parrafo" src="https://procoen.com/wp-content/uploads/2019/02/combustibles-fosiles-1.jpg" width="200">
+                     <img class="imagen-parrafo" src="https://www.forestprotection.com/images/ormansizlasmanin-baslica-nedenleri.jpg" width="200">
+                     <img class="imagen-parrafo" src="https://static7.depositphotos.com/1080027/690/i/450/depositphotos_6909227-stock-illustration-town-and-industrial-development.jpg" width="200">
+
+        <!-- Segundo párrafo -->
+        <p>
+            Entre las <b>principales</b> causas está el uso excesivo de combustibles <u>fósiles</u>, la <i>deforestación</i>  
+            y el crecimiento <b>industrial</b>. Cada acción humana, como el consumo excesivo y la falta de  
+            <u>conciencia</u> ambiental, genera un impacto directo en el *medio ambiente*.  
+            Las ciudades producen cada vez más calor y contaminantes que aceleran el <b>cambio climático</b>.  
+        </p>
+        <img class="imagen-parrafo" src="https://efeverde.com/wp-content/uploads/2022/01/deshielo-artico-ESA.jpg" width="200">
+        <img class="imagen-parrafo" src="https://observatorio.ceplan.gob.pe/uploads/Af6G4xy4QWqj62L57Up0k4l4.jpg" width="200">
+        <img class="imagen-parrafo" src="https://cdn.computerhoy.com/sites/navi.axelspringer.es/public/media/image/2019/11/aumento-nivel-mar.jpg" width="200">
+
+
+        <!-- Tercer párrafo -->
+        <p>
+            Los efectos son visibles: deshielo en los polos, sequías prolongadas, aumento del nivel del <u>mar</u>,  
+            pérdida de especies <i>animales</i> y enfermedades relacionadas con el calor extremo.  
+            Estos problemas no solo afectan a la <b>naturaleza</b>, sino también a la economía y a la salud pública.  
+            La seguridad alimentaria está en <u>riesgo</u> y las comunidades vulnerables son las más *afectadas*.  
+        </p>
+        <img class="imagen-parrafo" src="https://plataformazeo.com/wp-content/uploads/2020/05/Energi%CC%81a-LImpia-portada-1080x675.jpg" width="200">
+        <img class="imagen-parrafo" src="https://escuelainfantildelphos.es/wp-content/uploads/2025/01/26-01-2025_blog-educacion-ambiental.jpg" width="200">
+        <img class="imagen-parrafo" src="https://apd-prod-wordpress.s3.amazonaws.com/uploads/sites/2/2023/09/tecnologia-sostenible-ejemplos-2-scaled.jpg" width="200">
+
+        <!-- Cuarto párrafo extra -->
+        <p>
+            Para mitigar el <u>problema</u>, es necesario un compromiso global.  
+            Las naciones deben <i>colaborar</i> con políticas de energía limpia,  
+            fomentar la educación <b>ambiental</b> y promover tecnologías *sostenibles*.  
+            Los ciudadanos, por su parte, pueden reducir su huella de carbono usando transporte público,  
+            reciclando y cuidando el consumo de <u>energía</u>.  
+        </p>
+        <img class="imagen-parrafo" src="https://archivo.prensa-latina.cu/wp-content/uploads/2021/12/onu-logo.jpg" width="200">
+        <img class="imagen-parrafo" src="https://www.cambioclimaticochile.cl/wp-content/uploads/2018/03/IPCC-foto-sciencemag-1024x576.jpg" width="200">
+        <img class="imagen-parrafo" src="https://ayudaenaccion.b-cdn.net/uploads/2020/10/ONU.jpg" width="200">
+
+        <!-- Quinto párrafo extra -->
+        <p>
+            Diversas <b>organizaciones</b> internacionales, como la ONU y el IPCC,  
+            trabajan para concientizar sobre la importancia de actuar frente al <u>calentamiento</u> global.  
+            Sin embargo, es responsabilidad de todos cambiar los hábitos de consumo y adoptar *nuevas prácticas*.  
+            El futuro del planeta depende de la <i>acción</i> colectiva y de la <u>solidaridad</u> entre países.  
+        </p>
+        <img class="imagen-parrafo" src="https://www.anthropocenemagazine.org/wp-content/uploads/2018/08/tractors-400x250.jpg" width="200"
+> <img class="imagen-parrafo" src="https://archivo.prensa-latina.cu/wp-content/uploads/2023/01/perdida-de-habitat.jpg" width="200"
+><img class="imagen-parrafo" src="https://img.freepik.com/vector-premium/concepto-dano-salud-contaminacion-ambiental_99660-844.jpg" width="130"
+ ><img class="imagen-parrafo" src="https://natureconservancy-h.assetsadobe.com/is/image/content/dam/tnc/nature/en/photos/latin-america/TNC_PC2021_8280bc62f6f848b6b6764be8f91ed615-original.JPG" width="190"
+><img class="imagen-parrafo" src="https://saaccionasostenibilidad.blob.core.windows.net/media/816426/un-arbol-caido-y-un-ciervo-en-un-desierto-perdida-de-biodiversidad.jpg" width="250"
+ > 
+ <!-- Tabla -->
+        <h2 style="text-align:center; color:green; font-family:Broadway; font-size:16pt; text-transform:uppercase;">
+  Impactos Ambientales
+</h2>
+
+<table style="width:80%; border: 3px solid black; border-collapse: collapse; margin:20px;">
+  <tr>
+    <th style="border: 2px solid black; background-color:lightgreen; font-family:Broadway; font-size:18px;">Impacto</th>
+    <th style="border: 2px solid black; background-color:lightgreen; font-family:Broadway; font-size:18px;">Causa</th>
+    <th style="border: 2px solid black; background-color:lightgreen; font-family:Broadway; font-size:18px;">Consecuencia</th>
+  </tr>
+
+  <tr>
+    <td style="border: 2px solid black; font-family: Arial; font-size:14px; color:green;"><a href="deforestacion.html">Deforestación</a></td>
+    <td style="border: 2px solid black; font-family: Verdana; font-size:16px; color:blue;">Expansión agrícola</td>
+    <td style="border: 2px solid black; font-family: 'Times New Roman'; font-size:18px; color:red;">Pérdida de hábitat</td>
+  </tr>
+
+  <tr>
+    <td style="border: 2px solid black; font-family: Georgia; font-size:15px; color:purple;">Contaminación</td>
+    <td style="border: 2px solid black; font-family: Arial Black; font-size:14px; color:orange;">Uso de plásticos</td>
+    <td style="border: 2px solid black; font-family: Courier; font-size:16px; color:brown;">Daño a la salud</td>
+  </tr>
+
+  <tr>
+    <td style="border: 2px solid black; font-family: Impact; font-size:18px; color:darkblue;">Extinción</td>
+    <td style="border: 2px solid black; font-family: Tahoma; font-size:14px; color:darkgreen;">Caza ilegal</td>
+    <td style="border: 2px solid black; font-family: Calibri; font-size:16px; color:darkred;">Reducción de biodiversidad</td>
+  </tr>
+
+  <tr>
+    <!-- Aquí la celda con el vínculo -->
+    <td style="border: 2px solid black; font-family: Cambria; font-size:15px; color:teal;">
+      <a href="soluciones.html" style="text-decoration:none; color:purple; font-weight:bold;">Soluciones</a>
+    </td>
+    <td style="border: 2px solid black; font-family: Consolas; font-size:16px; color:navy;">Educación ambiental</td>
+    <td style="border: 2px solid black; font-family: Comic Sans MS; font-size:17px; color:crimson;">Cambio positivo</td>
+  </tr>
+</table>
+           
+        <!-- Pie de página -->
+        <footer>
+            <p>Sandra Zoé López Olivares – 3°B</p>
+            <img src="img/imageepo.jpg.png" alt="Escuela">
+        </footer>
+
+    </div>
+</body>
+</html>
